@@ -37,6 +37,9 @@ export const translations = {
     mojiTitle: "Moji Day",
     mojiDesc:
       "カレンダー型ライフトラッカー。シンプルな操作性と視認性を重視し、毎日の記録をサポート。",
+    guessmiiTitle: "Guessmii",
+    guessmiiDesc:
+      "オフラインで遊べるパーティー推測ゲーム。30テーマ・900問を収録し、オリジナルのお題作成やスコア記録にも対応。",
     clientAppsTitle: "モバイルアプリ開発（React Native）",
     clientAppsDesc:
       "大規模iOS・Androidアプリの新機能開発、フレームワークのアップデート、UI/UX改善を担当し、品質・安定性向上に貢献。",
@@ -107,7 +110,7 @@ export const translations = {
       {
         title: "バックエンド",
         items: [
-          "Node.js / PHP / Ruby",
+          "Node.js / PHP / Ruby / Rust",
           "REST API設計・連携",
           "MongoDB / MySQL / Firebase",
         ],
@@ -120,6 +123,7 @@ export const translations = {
         title: "インフラ・DevOps",
         items: [
           "DNS設計・運用",
+          "Kubernetes / コンテナ運用",
           "Cloud Functions",
           "Bitrise CI",
           "リリース管理",
@@ -168,6 +172,9 @@ export const translations = {
     mojiTitle: "Moji Day",
     mojiDesc:
       "A calendar-based life tracker focused on simple interactions and clear daily logging.",
+    guessmiiTitle: "Guessmii",
+    guessmiiDesc:
+      "An offline party guessing game with 30 built-in themes, 900 prompts, custom prompts, and local scoreboards.",
     clientAppsTitle: "Mobile App Development (React Native)",
     clientAppsDesc:
       "Developed new features, framework upgrades, and UX improvements for large-scale iOS and Android applications, contributing to the long-term quality and stability of enterprise products.",
@@ -240,7 +247,7 @@ export const translations = {
       {
         title: "Backend",
         items: [
-          "Node.js / PHP / Ruby",
+          "Node.js / PHP / Ruby / Rust",
           "REST API Design & Integration",
           "MongoDB / MySQL / Firebase",
         ],
@@ -253,6 +260,7 @@ export const translations = {
         title: "Infra & DevOps",
         items: [
           "DNS Management",
+          "Kubernetes / Container Orchestration",
           "Cloud Functions",
           "Bitrise CI",
           "Release Management",

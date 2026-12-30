@@ -272,8 +272,11 @@ export default function Home() {
               <div className="about-content">
                 <div className="about-profile">
                   <img
-                    src="/mck.jpg"
+                    src="/img/mck-400.webp"
                     alt="About"
+                    width={180}
+                    height={180}
+                    decoding="async"
                     className={`about-image ${isVisible ? "animate" : ""}`}
                   />
                   <h2 className="about-name">{t.aboutTitle}</h2>
@@ -322,26 +325,6 @@ export default function Home() {
             <section style={styles.section}>
               <h2 style={styles.title}>{t.projectsTitle}</h2>
               <div style={styles.projectGrid}>
-                {/* Web Development Card */}
-                <div style={styles.projectCard}>
-                  <div style={styles.iconContainer}>
-                    <Laptop size={64} color="#4a5759" strokeWidth={1.5} />
-                  </div>
-                  <h3 style={styles.projectTitle}>{t.projectsWebDevTitle}</h3>
-                  <div style={styles.projectsList}>
-                    {[5, 1, 2, 4].map((num) => (
-                      <div key={num} style={styles.projectItem}>
-                        <h4 style={styles.projectSubtitle}>
-                          {t[`project${num}Title`]}
-                        </h4>
-                        <p style={styles.projectDesc}>
-                          {t[`project${num}Desc`]}
-                        </p>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-
                 {/* Mobile Apps Card */}
                 <div style={styles.projectCard}>
                   <div style={styles.iconContainer}>
@@ -355,8 +338,12 @@ export default function Home() {
                     <div style={styles.appItem}>
                       <div style={styles.appHeader}>
                         <img
-                          src="/ari.png"
+                          src="/img/ari-128.webp"
                           alt="ari app icon"
+                          width={44}
+                          height={44}
+                          loading="lazy"
+                          decoding="async"
                           style={styles.appIcon}
                         />
                         <h4 style={styles.appTitle}>{t.ariTitle}</h4>
@@ -388,8 +375,12 @@ export default function Home() {
                     <div style={styles.appItem}>
                       <div style={styles.appHeader}>
                         <img
-                          src="/moji.png"
+                          src="/img/moji-128.webp"
                           alt="moji app icon"
+                          width={44}
+                          height={44}
+                          loading="lazy"
+                          decoding="async"
                           style={styles.appIcon}
                         />
                         <h4 style={styles.appTitle}>{t.mojiTitle}</h4>
@@ -417,6 +408,34 @@ export default function Home() {
                       </div>
                     </div>
 
+                    {/* Guessmii App */}
+                    <div style={styles.appItem}>
+                      <div style={styles.appHeader}>
+                        <img
+                          src="/img/guessmii-128.webp"
+                          alt="guessmii app icon"
+                          width={44}
+                          height={44}
+                          loading="lazy"
+                          decoding="async"
+                          style={styles.appIcon}
+                        />
+                        <h4 style={styles.appTitle}>{t.guessmiiTitle}</h4>
+                      </div>
+                      <p style={styles.projectDesc}>{t.guessmiiDesc}</p>
+                      <div style={styles.storeLinks}>
+                        <a
+                          href="https://apps.apple.com/jp/app/guessmii/id6797212307"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="store-button store-button--active"
+                        >
+                          App Store{" "}
+                          <ExternalLink size={14} style={styles.linkIcon} />
+                        </a>
+                      </div>
+                    </div>
+
                     <div style={styles.appItem}>
                       <div style={styles.appHeader}>
                         <h4 style={styles.appTitle}>{t.clientAppsTitle}</h4>
@@ -425,6 +444,26 @@ export default function Home() {
                     </div>
                   </div>
                 </div>
+                {/* Web Development Card */}
+                <div style={styles.projectCard}>
+                  <div style={styles.iconContainer}>
+                    <Laptop size={64} color="#4a5759" strokeWidth={1.5} />
+                  </div>
+                  <h3 style={styles.projectTitle}>{t.projectsWebDevTitle}</h3>
+                  <div style={styles.projectsList}>
+                    {[5, 1, 2, 4].map((num) => (
+                      <div key={num} style={styles.projectItem}>
+                        <h4 style={styles.projectSubtitle}>
+                          {t[`project${num}Title`]}
+                        </h4>
+                        <p style={styles.projectDesc}>
+                          {t[`project${num}Desc`]}
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+
               </div>
             </section>
           )}
@@ -440,7 +479,14 @@ export default function Home() {
                   rel="noopener noreferrer"
                   className="note-profile"
                 >
-                  <img src="/note.png" alt="note profile" loading="lazy" />
+                  <img
+                    src="/img/note-128.webp"
+                    alt="note profile"
+                    width={56}
+                    height={56}
+                    loading="lazy"
+                    decoding="async"
+                  />
                 </a>
                 <div className="note-header-text">
                   <h2>{t.blogTitle}</h2>

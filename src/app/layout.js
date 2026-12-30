@@ -9,7 +9,13 @@ export default function RootLayout({ children }) {
   return (
     <html lang="ja">
       <head>
-        <link rel="preload" as="image" href="/bg.jpg" fetchPriority="high" />
+        <link
+          rel="preload"
+          as="image"
+          href="/img/bg-1600.webp"
+          imageSrcSet="/img/bg-1600.webp 1x, /img/bg-2560.webp 2x"
+          fetchPriority="high"
+        />
       </head>
       <body>{children}</body>
     </html>

@@ -37,10 +37,10 @@ export default function FlipBook() {
       <div id="arrow" className="arrow-right">→</div>
       <div className="book small-book">
         <div id="pages" className="pages">
-          <div className="page" style={{ backgroundImage: "url(/1pg.jpg)" }}></div>
-          <div className="page" style={{ backgroundImage: "url(/2pg.jpg)" }}></div>
-          <div className="page" style={{ backgroundImage: "url(/3pg.jpg)" }}></div>
-          <div className="page" style={{ backgroundImage: "url(/4pg.jpg)" }}></div>
+          <div className="page" style={{ backgroundImage: "url(/img/1pg-400.webp)" }}></div>
+          <div className="page" style={{ backgroundImage: "url(/img/2pg-400.webp)" }}></div>
+          <div className="page" style={{ backgroundImage: "url(/img/3pg-400.webp)" }}></div>
+          <div className="page" style={{ backgroundImage: "url(/img/4pg-400.webp)" }}></div>
         </div>
       </div>
     </div>
